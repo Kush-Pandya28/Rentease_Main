@@ -1,0 +1,106 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 30 33% 96%;
+    --foreground: 0 0% 18%;
+
+    --card: 30 25% 98%;
+    --card-foreground: 0 0% 18%;
+
+    --popover: 30 25% 98%;
+    --popover-foreground: 0 0% 18%;
+
+    --primary: 0 0% 18%;
+    --primary-foreground: 30 33% 96%;
+
+    --secondary: 30 15% 90%;
+    --secondary-foreground: 0 0% 18%;
+
+    --muted: 30 15% 93%;
+    --muted-foreground: 0 0% 55%;
+
+    --accent: 39 46% 61%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 30 15% 88%;
+    --input: 30 15% 88%;
+    --ring: 39 46% 61%;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 30 25% 98%;
+    --sidebar-foreground: 0 0% 18%;
+    --sidebar-primary: 0 0% 18%;
+    --sidebar-primary-foreground: 30 33% 96%;
+    --sidebar-accent: 30 15% 93%;
+    --sidebar-accent-foreground: 0 0% 18%;
+    --sidebar-border: 30 15% 88%;
+    --sidebar-ring: 39 46% 61%;
+  }
+
+  .dark {
+    --background: 0 0% 10%;
+    --foreground: 30 25% 92%;
+
+    --card: 0 0% 13%;
+    --card-foreground: 30 25% 92%;
+
+    --popover: 0 0% 13%;
+    --popover-foreground: 30 25% 92%;
+
+    --primary: 30 33% 96%;
+    --primary-foreground: 0 0% 18%;
+
+    --secondary: 0 0% 18%;
+    --secondary-foreground: 30 25% 92%;
+
+    --muted: 0 0% 18%;
+    --muted-foreground: 0 0% 55%;
+
+    --accent: 39 46% 61%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 62% 31%;
+    --destructive-foreground: 30 25% 92%;
+
+    --border: 0 0% 20%;
+    --input: 0 0% 20%;
+    --ring: 39 46% 61%;
+
+    --sidebar-background: 0 0% 10%;
+    --sidebar-foreground: 30 25% 92%;
+    --sidebar-primary: 30 33% 96%;
+    --sidebar-primary-foreground: 0 0% 18%;
+    --sidebar-accent: 0 0% 18%;
+    --sidebar-accent-foreground: 30 25% 92%;
+    --sidebar-border: 0 0% 20%;
+    --sidebar-ring: 39 46% 61%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply tracking-tight;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
