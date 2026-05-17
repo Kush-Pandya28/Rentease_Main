@@ -1,0 +1,12 @@
+Field Name       | Data Type          | Description
+-------------------------------------------------------------------------
+id               | AutoField (PK)     | Auto-generated primary key.
+code             | CharField(20)      | Coupon code (e.g., 'WELCOME30').
+description      | TextField          | Description of the coupon.
+discount_percent | DecimalField       | Discount percentage.
+max_discount     | DecimalField       | Maximum discount amount in currency.
+min_order        | DecimalField       | Minimum order value to apply coupon.
+max_uses         | IntegerField       | Maximum total uses (0 for unlimited).
+used_count       | IntegerField       | Number of times currently used.
+valid_until      | DateField          | Expiry date of the coupon.
+active           | BooleanField       | Is the coupon currently active.

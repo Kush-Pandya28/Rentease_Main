@@ -1,0 +1,10 @@
+Field Name      | Data Type          | Description
+-------------------------------------------------------------------------
+id              | AutoField (PK)     | Auto-generated primary key.
+user_id         | ForeignKey         | Reference to the User.
+product_id      | CharField(50)      | Reference to the Product.
+name            | CharField(100)     | Product name.
+image           | ImageField         | Product thumbnail image.
+price_per_month | DecimalField       | Monthly price selected for tenure.
+deposit         | DecimalField       | Deposit amount.
+tenure          | IntegerField       | Selected rental duration in months.

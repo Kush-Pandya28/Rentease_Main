@@ -1,0 +1,9 @@
+Field Name      | Data Type          | Description
+-------------------------------------------------------------------------
+id              | AutoField (PK)     | Auto-generated primary key.
+order_id        | ForeignKey         | Reference to Order table.
+amount          | DecimalField       | Amount paid.
+payment_method  | CharField(50)      | Method (Credit Card, COD).
+status          | CharField(20)      | Payment status (paid, pending, failed).
+transaction_id  | CharField(100)     | External payment gateway ID.
+created_at      | DateTimeField      | Timestamp of payment.

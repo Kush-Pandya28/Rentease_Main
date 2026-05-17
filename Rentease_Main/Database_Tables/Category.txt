@@ -1,0 +1,7 @@
+Field Name      | Data Type          | Description
+-------------------------------------------------------------------------
+id              | AutoField (PK)     | Auto-generated primary key.
+name            | CharField(50)      | Category name (e.g., Furniture).
+slug            | SlugField          | URL-friendly name.
+image           | ImageField         | Category thumbnail image.
+description     | TextField          | Short description of the category.

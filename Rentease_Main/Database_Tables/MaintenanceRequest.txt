@@ -1,0 +1,8 @@
+Field Name      | Data Type          | Description
+-------------------------------------------------------------------------
+id              | CharField(PK)      | Request identifier (e.g., 'MR001').
+product_name    | CharField(100)     | Name of the rented product.
+description     | TextField          | Description of the maintenance issue.
+status          | CharField(20)      | Status ('in_progress', 'resolved').
+priority        | CharField(20)      | Priority level ('low', 'medium', 'high').
+created_at      | DateField          | Date when request was created.

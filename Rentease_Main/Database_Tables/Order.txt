@@ -1,0 +1,10 @@
+Field Name      | Data Type          | Description
+-------------------------------------------------------------------------
+id              | CharField(PK)      | Order identifier (e.g., 'ORD001').
+customer        | CharField(100)     | Name of the customer.
+email           | EmailField         | Email of the customer.
+items           | TextField          | Comma-separated rented product names.
+total           | DecimalField       | Total amount (rent + deposit).
+status          | CharField(20)      | Status ('active', 'pending', 'delivered', 'returned').
+city            | CharField(50)      | Delivery city.
+date            | DateField          | Date when the order was placed.

@@ -1,0 +1,14 @@
+Field Name      | Data Type          | Description
+-------------------------------------------------------------------------
+id              | AutoField (PK)     | Auto-generated primary key.
+user_id         | ForeignKey         | Reference to the User.
+order_id        | ForeignKey         | Reference to the related Order.
+full_name       | CharField(100)     | Full name for delivery.
+phone           | CharField(20)      | Contact phone number for delivery.
+street_address  | TextField          | Detailed street address.
+city            | CharField(50)      | City name.
+pincode         | CharField(10)      | Area postal code.
+landmark        | CharField(100)     | Optional nearby landmark.
+delivery_date   | DateField          | Preferred delivery date selected.
+payment_method  | CharField(50)      | Selected payment method ('card' or 'cod').
+created_at      | DateTimeField      | Timestamp of the checkout completion.

@@ -1,0 +1,9 @@
+Field Name      | Data Type          | Description
+-------------------------------------------------------------------------
+id              | AutoField (PK)     | Auto-generated primary key.
+product_id      | ForeignKey         | Reference to the Product table.
+user_name       | CharField(50)      | Name of the reviewer.
+rating          | IntegerField       | Star rating given (1 to 5).
+comment         | TextField          | Review comment/feedback.
+date            | DateField          | Date the review was submitted.
+verified        | BooleanField       | True if reviewer actually rented the product.

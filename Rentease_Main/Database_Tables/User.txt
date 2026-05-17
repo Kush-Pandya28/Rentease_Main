@@ -1,0 +1,9 @@
+Field Name    | Data Type          | Description
+-------------------------------------------------------------------------
+id            | AutoField (PK)     | Auto-generated primary key.
+name          | CharField(100)     | Full name of the user.
+email         | EmailField         | Unique email address used for login.
+password      | CharField(128)     | Password hash.
+role          | CharField(20)      | User role ('user' or 'admin').
+phone         | CharField(20)      | Contact phone number.
+city          | CharField(50)      | City of the user.

@@ -1,0 +1,19 @@
+Field Name       | Data Type          | Description
+-------------------------------------------------------------------------
+id               | AutoField (PK)     | Auto-generated primary key.
+name             | CharField(100)     | Name of the product.
+category         | CharField(50)      | Category name.
+category_slug    | SlugField          | URL-friendly category name.
+image            | ImageField         | Main product image path.
+images           | JSONField          | Array of additional image paths.
+price_per_month  | DecimalField       | Monthly rental price.
+original_price   | DecimalField       | Original cost of the product.
+rating           | DecimalField       | Product rating (e.g., 4.5).
+reviews          | IntegerField       | Number of reviews.
+badge            | CharField(20)      | Optional badge (e.g., 'Popular', 'New').
+deposit          | DecimalField       | Refundable deposit amount.
+description      | TextField          | Detailed description.
+specifications   | JSONField          | Key-value pairs of specifications.
+rental_plans     | JSONField          | Array of tenure, price, and discount.
+stock            | IntegerField       | Available stock quantity.
+city             | CharField(50)      | City where product is available.
